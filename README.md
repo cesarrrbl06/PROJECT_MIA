@@ -19,7 +19,8 @@ PROJECT_MIA-/
 │   ├── HAM10000_metadata.csv          metadata original
 │   └── HAM10000_clean_metadata.csv    metadata + target + blur_score
 ├── notebooks/
-│   └── 01_preprocessing.ipynb         preprocesado (Nacho): vello, reflejos, CLAHE, blur_score
+│   ├── 01_preprocessing.ipynb         preprocesado (Nacho): vello, reflejos, CLAHE, blur_score
+│   └── 02_splits_and_training.ipynb   partición + entrenamiento en Colab (César)
 ├── src/
 │   ├── utils.py                       semillas, dispositivo (cuda/mps/cpu), mapeo binario
 │   ├── make_splits.py                 partición fija por lesion_id → splits/split.csv

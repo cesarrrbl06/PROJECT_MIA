@@ -4,7 +4,6 @@ import random
 from pathlib import Path
 
 import numpy as np
-import torch
 
 # Raíz del repo (src/..) para que los scripts funcionen desde cualquier carpeta
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +27,8 @@ def to_binary(dx: str) -> int:
 
 def set_seed(seed: int = SEED) -> None:
     """Fija todas las semillas para que los resultados sean reproducibles."""
+    import torch
+
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -39,13 +40,17 @@ def set_seed(seed: int = SEED) -> None:
 
 def seed_worker(worker_id: int) -> None:
     """Semilla por worker del DataLoader."""
+    import torch
+
     worker_seed = torch.initial_seed() % 2**32
     np.random.seed(worker_seed)
     random.seed(worker_seed)
 
 
-def get_device(force: str | None = None) -> torch.device:
+def get_device(force: str | None = None):
     """cuda > mps > cpu, salvo que se fuerce uno con --device."""
+    import torch
+
     if force:
         return torch.device(force)
     if torch.cuda.is_available():
