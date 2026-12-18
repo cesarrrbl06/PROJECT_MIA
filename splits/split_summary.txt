@@ -1,0 +1,15 @@
+seed=42 val=0.15 test=0.15
+train:  7054 imágenes |  5228 lesiones | maligno 19.49 %
+val  :  1464 imágenes |  1121 lesiones | maligno 19.33 %
+test :  1497 imágenes |  1121 lesiones | maligno 19.77 %
+
+Imágenes por clase y split:
+split  train  val  test
+dx                     
+akiec    233   43    51
+bcc      365   72    77
+bkl      775  167   157
+df        76   17    22
+mel      777  168   168
+nv      4730  975  1000
+vasc      98   22    22
