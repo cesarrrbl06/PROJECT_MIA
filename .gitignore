@@ -1,0 +1,18 @@
+# Datos: se comparten por Drive, no por GitHub (solo se sube data/README.md)
+data/*
+!data/README.md
+
+# Pesos y ejecuciones de prueba
+*.pt
+*.pth
+results/devrun_*/
+
+# Python / entornos
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
