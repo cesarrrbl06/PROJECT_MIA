@@ -1,0 +1,27 @@
+{
+  "split_csv": "splits/split.csv",
+  "img_dir": "/content/data/raw_224",
+  "img_size": 224,
+  "model": "efficientnet_b0",
+  "no_pretrained": false,
+  "freeze_backbone": false,
+  "loss": "weighted_bce",
+  "focal_alpha": 0.75,
+  "focal_gamma": 2.0,
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "patience": 5,
+  "num_workers": 2,
+  "seed": 42,
+  "device": "cuda",
+  "fast_dev_run": false,
+  "subset_size": null,
+  "out_dir": "results",
+  "run_name": "effb0_wbce_raw",
+  "eval_test": false,
+  "loss_info": {
+    "pos_weight": 4.13
+  }
+}

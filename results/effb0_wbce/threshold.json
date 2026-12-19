@@ -1,0 +1,6 @@
+{
+  "model_run": "effb0_wbce",
+  "method": "highest threshold with validation sensitivity >= 0.9",
+  "threshold": 0.3355681002140045,
+  "youden_threshold": 0.4249614477157593
+}

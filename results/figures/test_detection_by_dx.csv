@@ -1,0 +1,8 @@
+dx,n,predicted_malignant
+akiec,51,0.98
+bcc,77,0.896
+bkl,157,0.427
+df,22,0.864
+mel,168,0.792
+nv,1000,0.126
+vasc,22,0.182
